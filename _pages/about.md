@@ -28,11 +28,13 @@ My research broadly lies in **Trustworthy AI**, with a particular focus on deepe
 
 - **Deep Learning Theory:** Deepening our theoretical understanding of how deep neural networks train and generalize, covering feature learning [[ICML'26a](#icml26a), [Arxiv'26](#arxiv26)], and in-context learning [[ICML'26b]](#icml26b).
 
-- **Algorithmic Efficiency:** Developing principled and efficient methods to optimize both training and inference. My current focus includes low-overhead data-centric valuation [[ACL'26]](#acl26) and algorithmic inference acceleration through speculative decoding[[Arxiv'26b]](#iclr27).
+- **Algorithmic Efficiency:** Developing principled and efficient methods to optimize both training and inference. My current focus includes low-overhead data-centric valuation [[ACL'26]](#acl26) and algorithmic inference acceleration through speculative decoding[[ICLR'27]](#iclr27).
 
 News
 ======
-
+- **`Nov 2026`** 🎉 One paper has been accepted to **[ICLR 2027](https://iclr.cc/)**! See you in San Francisco!
+- **`Oct 2026`** 🎓 Started a visiting research appointment at **[UIUC](https://ischool.illinois.edu/)**.
+- **`Jul 2026`** ✈️ Attended **[ICML 2026](https://icml.cc/)** in Seoul and presented our research!
 - **`May 2026`** 🎉 Two papers (one **first-author** and one **co-first author**) have been accepted to **[ICML 2026](https://icml.cc/)**! See you in Seoul!
 - **`Apr 2026`** 🎉 One paper has been accepted to **[ACL Main 2026](https://2026.aclweb.org)**!
 - **`Mar 2026`** 🎉 Two papers have been accepted to the **[ICLR 2026 DATA-FM Workshop](https://iclr.cc/virtual/2026/workshop/10000798)**!
@@ -55,6 +57,10 @@ Publications
   <br> **Jiaming Zhang**\*, Mingxi Lei\*, Meng Ding, Mengdi Li, Zihang Xiang, Difei Xu, Jinhui Xu, Di Wang
   <br> *Conference on Language Modeling (CoLM 2025)* &nbsp; [![arXiv](https://img.shields.io/badge/arXiv-2502.17515-B31B1B?style=flat-square&logo=arxiv)](https://arxiv.org/pdf/2502.17515)
 
+- <span id="iclr27"></span>**[ICLR'27]** **MDSeq: Sequence-Level Verification for Multi-Draft Speculative Decoding**
+  <br> **Jiaming Zhang**, Feng Zhou
+  <br> *International Conference on Learning Representations (ICLR 2027)* &nbsp; [![CCF-A](https://img.shields.io/badge/CCF--A-E11D48?style=flat-square)](#) [![arXiv](https://img.shields.io/badge/arXiv-2604.19724-B31B1B?style=flat-square&logo=arxiv)](https://openreview.net/pdf?id=PCECUDVOgB)
+
 - <span id="icml26b"></span>**[ICML'26b]** **Algorithmic Recourse of In-Context Learning for Tabular Data**
   <br> Wenshuo Dong\*, **Jiaming Zhang**\*, Shaopneg Fu, Hongbin Lin, Di Wang, Lijie Hu
   <br>*International Conference on Machine Learning (ICML 2026)* &nbsp; [![CCF-A](https://img.shields.io/badge/CCF--A-E11D48?style=flat-square)](#) [![arXiv](https://img.shields.io/badge/arXiv-2605.31272-B31B1B?style=flat-square&logo=arxiv)](https://arxiv.org/pdf/2605.31272)
@@ -68,9 +74,7 @@ Publications
   <br> **Jiaming Zhang**\*, Huanyi Xie\*, Meng Ding, Shaopeng Fu, Jinyan Liu, Di Wang
   <br> *Submitted to ICLR'27* &nbsp; [![arXiv](https://img.shields.io/badge/arXiv-2602.03872-B31B1B?style=flat-square&logo=arxiv)](https://arxiv.org/pdf/2602.03872)
 
-- <span id="iclr27"></span>**[Submitted to ICLR'27]** **MDSeq: Sequence-Level Verification for Multi-Draft Speculative Decoding**
-  <br> **Jiaming Zhang**, Feng Zhou
-  <br> *Submitted to ICLR'27* 
+
 
 Teaching
 ======
