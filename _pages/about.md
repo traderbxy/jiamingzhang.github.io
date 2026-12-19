@@ -32,7 +32,10 @@ My research broadly lies in **Trustworthy AI**, with a particular focus on deepe
 
 News
 ======
-- **`Nov 2026`** 🎉 One paper has been accepted to **[ICLR 2027](https://iclr.cc/)**! See you in San Francisco!
+
+<div style="height: 320px; overflow-y: auto; padding-right: 12px;" markdown="1">
+  
+- **`Dec 2026`** 🎉 One paper has been accepted to **[ICLR 2027](https://iclr.cc/)**! See you in San Francisco!
 - **`Oct 2026`** 🎓 Started a visiting research appointment at **[UIUC](https://ischool.illinois.edu/)**.
 - **`Jul 2026`** ✈️ Attended **[ICML 2026](https://icml.cc/)** in Seoul and presented our research!
 - **`May 2026`** 🎉 Two papers (one **first-author** and one **co-first author**) have been accepted to **[ICML 2026](https://icml.cc/)**! See you in Seoul!
@@ -43,7 +46,9 @@ News
 - **`Jul 2025`** 🎉 One paper (**first-author**) has been accepted to the **[Conference on Language Modeling (CoLM 2025)](https://colmweb.org/)**!
 - **`Jun 2025`** 🎓 I graduated with a Bachelor's degree from **Renmin University of China (RUC)**.
 - **`Feb 2025`** 📄 We released our new preprint ["Towards User-level Private Reinforcement Learning with Human Feedback"](https://arxiv.org/pdf/2502.17515).
-  
+
+</div>
+
 Publications
 ======
 \* indicates co-first authors.
@@ -59,7 +64,7 @@ Publications
 
 - <span id="iclr27"></span>**[ICLR'27]** **MDSeq: Sequence-Level Verification for Multi-Draft Speculative Decoding**
   <br> **Jiaming Zhang**, Feng Zhou
-  <br> *International Conference on Learning Representations (ICLR 2027)* &nbsp; [![CCF-A](https://img.shields.io/badge/CCF--A-E11D48?style=flat-square)](#) [![arXiv](https://img.shields.io/badge/arXiv-2604.19724-B31B1B?style=flat-square&logo=arxiv)](https://openreview.net/pdf?id=PCECUDVOgB)
+  <br> *International Conference on Learning Representations (ICLR 2027)* &nbsp; [![CCF-A](https://img.shields.io/badge/CCF--A-E11D48?style=flat-square)](#) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-B31B1B?style=flat-square)](https://openreview.net/pdf?id=PCECUDVOgB)
 
 - <span id="icml26b"></span>**[ICML'26b]** **Algorithmic Recourse of In-Context Learning for Tabular Data**
   <br> Wenshuo Dong\*, **Jiaming Zhang**\*, Shaopneg Fu, Hongbin Lin, Di Wang, Lijie Hu
